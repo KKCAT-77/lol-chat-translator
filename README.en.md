@@ -32,7 +32,7 @@ Automatically translates incoming foreign-language chat messages in the League o
 
 ## Installation
 
-1. Install **Pengu Loader**.
+1. Install **Pengu Loader(https://pengu.lol/)**.
 2. Place the `chat-translator` folder into `Pengu Loader/plugins/`.
 3. Restart the League of Legends client.
 4. Press `Ctrl+Shift+T` to open the settings panel and enter your API Key.
