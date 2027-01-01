@@ -4,7 +4,7 @@
 
 Automatically translates incoming foreign-language chat messages in the League of Legends client into your chosen target language (default: Simplified Chinese), with a clickable **🔄 翻译 / 📄 原文** toggle between the translation and the original text.
 
-**Compatible with Pengu Loader v1.1.x (including v1.1.6) and v1.2+.**
+**Pengu Loader v1.1.6**
 
 ---
 
@@ -12,6 +12,7 @@ Automatically translates incoming foreign-language chat messages in the League o
 
 - [Features](#features)
 - [Installation](#installation)
+- [EffectPreview](#EffectPreview)
 - [Configuration](#configuration)
 - [Usage](#usage)
 - [FAQ](#faq)
@@ -35,6 +36,10 @@ Automatically translates incoming foreign-language chat messages in the League o
 2. Place the `chat-translator` folder into `Pengu Loader/plugins/`.
 3. Restart the League of Legends client.
 4. Press `Ctrl+Shift+T` to open the settings panel and enter your API Key.
+
+---
+
+## EffectPreview
 
 ---
 
