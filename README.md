@@ -1,4 +1,3 @@
-markdown
 # chat-translator — 英雄联盟客户端聊天自动翻译
 
 **中文** | [English](./README.en.md)
