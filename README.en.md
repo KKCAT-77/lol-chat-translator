@@ -40,7 +40,8 @@ Automatically translates incoming foreign-language chat messages in the League o
 ---
 
 ## EffectPreview
-
+ <img src="assets/chat-1.png" width="1080" alt="翻译效果"> 
+ <img src="assets/chat-ui.png" width="1080" alt="UI界面"> 
 ---
 
 ## Configuration
@@ -93,4 +94,3 @@ If you find this project helpful, consider buying me a coffee ☕
 | :--- | :--- |
 | <img src="assets/wechat_qr.png" width="180" alt="WeChat QR"> | [Donate](https://ko-fi.com/your-username) |
 
-> Replace `https://ko-fi.com/your-username` above with your own link.
