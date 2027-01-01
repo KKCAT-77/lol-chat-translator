@@ -95,4 +95,4 @@
 | :--- | :--- |
 | <img src="assets/wechat_qr.png" width="180" alt="微信赞赏码"> | [点击支持](https://ko-fi.com/你的用户名) |
 
-> 把上面 `https://ko-fi.com/你的用户名` 换成你自己的链接即可。
+
