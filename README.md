@@ -31,7 +31,8 @@
 ---
 
 ## 效果预览
-| <img src="assets/chat-1.png" width="180" alt="翻译效果"> |
+ <img src="assets/chat-1.png" width="720" alt="翻译效果"> 
+ <img src="assets/chat-ui.png" width="720" alt="翻译效果"> 
 
 ---
 
