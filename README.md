@@ -35,6 +35,7 @@
 可配置启用状态、目标语言、AI 服务商、API Key、接口地址和模型，并支持一键测试接口。
 
 ### 方式 B：直接编辑 `config.json`
+```
 {
   "enabled": true,
   "provider": "qwen",
@@ -43,7 +44,7 @@
   "model": "qwen-turbo",
   "targetLang": "zh-CN"
 }
-
+```
 ## 使用
 收到外语消息后，聊天气泡直接显示译文，后面跟着 ⚙ 翻译 按钮：
 - 点一下 → 切回原文，按钮变为 ⚙ 原文。
