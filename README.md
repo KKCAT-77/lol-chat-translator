@@ -38,7 +38,7 @@
 
 ## 安装
 
-1. 安装 **Pengu Loader** 插件助手。
+1. 安装 **Pengu Loader(https://pengu.lol/)** 插件助手。
 2. 将 `chat-translator` 文件夹放入 `Pengu Loader/plugins/` 目录。
 3. 重启英雄联盟客户端。
 4. 按 `Ctrl+Shift+T` 打开设置面板，填入 API Key 即可使用。
