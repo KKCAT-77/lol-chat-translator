@@ -52,8 +52,8 @@ markdown
 
 ##常见问题
 现象/排查
-按 Ctrl+Shift+T 没反应/确认插件已加载（Console 有 [chat-translator] 日志）。
-收到新消息没翻译/检查 Console 日志：可能是短句、纯符号或已是目标语言。
-提示 HTTP 401/403/API Key 无效或无权限，请重新填写。
-提示 HTTP 400/多为模型名不存在或无权限。
-提示 HTTP 404/接口地址写错，或与 Key 不匹配。
+- 按 Ctrl+Shift+T 没反应/确认插件已加载（Console 有 [chat-translator] 日志）。
+- 收到新消息没翻译/检查 Console 日志：可能是短句、纯符号或已是目标语言。
+- 提示 HTTP 401/403/API Key 无效或无权限，请重新填写。
+- 提示 HTTP 400/多为模型名不存在或无权限。
+- 提示 HTTP 404/接口地址写错，或与 Key 不匹配。
