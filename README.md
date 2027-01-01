@@ -93,6 +93,6 @@
 
 | 微信赞赏码 | PayPal / Ko-fi |
 | :--- | :--- |
-| <img src="assets/wechat_qr.png" width="180" alt="微信赞赏码"> | [点击支持](https://ko-fi.com/你的用户名) |
+| <img src="assets/wechat_qr.png" width="180" alt="微信赞赏码"> | [点击支持](https://ko-fi.com/kkcat77) |
 
 
