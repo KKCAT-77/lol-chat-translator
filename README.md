@@ -50,11 +50,14 @@
 - 再点一下 → 切回译文，按钮变回 ⚙ 翻译。
 
 ## 常见问题
-现象/排查
-- 按 Ctrl+Shift+T 没反应/确认插件已加载（Console 有 [chat-translator] 日志）。
-- 收到新消息没翻译/检查 Console 日志：可能是短句、纯符号或已是目标语言。
-- 提示 HTTP 401/403/API Key 无效或无权限，请重新填写。
-- 提示 HTTP 400/多为模型名不存在或无权限。
-- 提示 HTTP 404/接口地址写错，或与 Key 不匹配。
+现象|排查
+- 按 Ctrl+Shift+T 没反应|确认插件已加载（Console 有 [chat-translator] 日志）。
+- 收到新消息没翻译|检查 Console 日志：可能是短句、纯符号或已是目标语言。
+- 提示 HTTP 401/403|API Key 无效或无权限，请重新填写。
+- 提示 HTTP 400|多为模型名不存在或无权限。
+- 提示 HTTP 404|接口地址写错，或与 Key 不匹配。
 
 ## 打赏支持
+如果觉得这个项目对你有帮助，欢迎请我喝杯咖啡 ☕️
+微信赞赏码	PayPal / Ko-fi
+<img src="assets/wechat_qr.png" width="180">	https://img.shields.io/badge/Donate-PayPal-blue.svg
