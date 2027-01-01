@@ -92,5 +92,5 @@ If you find this project helpful, consider buying me a coffee ☕
 
 | WeChat QR (CN) | PayPal / Ko-fi |
 | :--- | :--- |
-| <img src="assets/wechat_qr.png" width="180" alt="WeChat QR"> | [Donate](https://ko-fi.com/your-username) |
+| <img src="assets/wechat_qr.png" width="180" alt="WeChat QR"> | [Donate](https://ko-fi.com/kkcat77) |
 
